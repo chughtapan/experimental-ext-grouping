@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synthesize Workflow Skills"
+  short_description: "Optimize MCP tool groups and triggers from task traces"
+  default_prompt: "Use $synthesize-workflows to turn representative requests into tested MCP workflow skills."
